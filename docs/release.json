@@ -1,0 +1,8 @@
+{
+  "tag": "v0.8.0-test.2",
+  "label": "v0.8.0 시험판 2 · 나이스 0.13.9",
+  "win": "https://github.com/ARTHONG1/ttokttak-saenggibu/releases/download/v0.8.0-test.2/TtokttakSaenggibu-Setup-0.8.0.exe",
+  "mac": "https://github.com/ARTHONG1/ttokttak-saenggibu/releases/download/v0.7.1/TtokttakSaenggibu-0.7.1-arm64.dmg",
+  "winTag": "v0.8.0 시험판",
+  "macTag": "v0.7.1"
+}
