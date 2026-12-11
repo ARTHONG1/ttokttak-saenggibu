@@ -1,9 +1,9 @@
 {
-  "tag": "v0.8.0-test.2",
-  "label": "v0.8.0 시험판 2",
-  "win": "https://github.com/ARTHONG1/ttokttak-saenggibu/releases/download/v0.8.0-test.2/TtokttakSaenggibu-Setup-0.8.0.exe",
-  "mac": "https://github.com/ARTHONG1/ttokttak-saenggibu/releases/download/v0.7.1/TtokttakSaenggibu-0.7.1-arm64.dmg",
-  "winTag": "v0.8.0 시험판",
-  "macTag": "v0.7.1",
+  "tag": "v0.8.2",
+  "label": "최신 버전 v0.8.2",
+  "win": "https://github.com/ARTHONG1/ttokttak-saenggibu/releases/download/v0.8.2/TtokttakSaenggibu-Setup-0.8.2.exe",
+  "mac": "https://github.com/ARTHONG1/ttokttak-saenggibu/releases/download/v0.8.2/TtokttakSaenggibu-0.8.2-arm64.dmg",
+  "winTag": "",
+  "macTag": "",
   "youtube": ""
 }
