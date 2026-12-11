@@ -1,8 +1,8 @@
 {
-  "tag": "v0.8.3",
-  "label": "최신 버전 v0.8.3",
-  "win": "https://github.com/ARTHONG1/ttokttak-saenggibu/releases/download/v0.8.3/TtokttakSaenggibu-Setup-0.8.3.exe",
-  "mac": "https://github.com/ARTHONG1/ttokttak-saenggibu/releases/download/v0.8.3/TtokttakSaenggibu-0.8.3-arm64.dmg",
+  "tag": "v0.8.4",
+  "label": "최신 버전 v0.8.4",
+  "win": "https://github.com/ARTHONG1/ttokttak-saenggibu/releases/download/v0.8.4/TtokttakSaenggibu-Setup-0.8.4.exe",
+  "mac": "https://github.com/ARTHONG1/ttokttak-saenggibu/releases/download/v0.8.4/TtokttakSaenggibu-0.8.4-arm64.dmg",
   "winTag": "",
   "macTag": "",
   "youtube": ""
